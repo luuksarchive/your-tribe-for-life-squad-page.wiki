@@ -14,4 +14,4 @@ Taakverdeling vanaf het begin.
 
 ## Code conventies toegepast?
 
-Sveltekit & gebruikt.
+Sveltekit & Prismic gebruikt.
