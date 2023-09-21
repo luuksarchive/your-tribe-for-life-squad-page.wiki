@@ -1,3 +1,13 @@
 # 🌍 Integratie
 
-Het project is opgeslagen in GitHub en wordt met behulp van Vercel live gezet, wanneer er een push wordt gedaan op de main branch.
+## Repository
+
+Het project is opgeslagen in GitHub.
+
+## Hosting
+
+Het project staat live via [Vercel](https://vercel.com/luukbrauckmann/fdnd-s13-l2)
+
+## Koppelingen
+
+In Vercel is de GitHub repo gekoppeld. Bij elke push naar de main branch bouwt Vercel automatisch een nieuwe versie.
